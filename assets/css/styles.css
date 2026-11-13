@@ -1,0 +1,386 @@
+html,
+body
+{
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1 
+{
+    font-family: 'Six Caps', sans-serif;
+    font-size: 80px;
+}
+
+a 
+{
+    color:#ff7f6a;
+}
+
+a:hover,
+a:active,
+a:visited 
+{
+     color:#C55643;
+}
+
+h2 
+{
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color:#333;
+}
+
+p 
+{
+    line-height: 1.6;
+    font-size: 14px;
+    color:#413d4b;
+}
+
+.company-motto {
+    margin-top: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.main-image 
+{
+    height: 600px;
+    background: url('../img/main-image.jpg') center bottom no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    position: relative;
+}
+
+.main-image.sub-page 
+{
+    height: 300px;
+}
+
+.main-image:before 
+{
+    content:'';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#621f1f+0,752524+100&0.85+0,0.85+100 */
+background: -moz-linear-gradient(left,  rgba(98,31,31,0.85) 0%, rgba(117,37,36,0.85) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(left,  rgba(98,31,31,0.85) 0%,rgba(117,37,36,0.85) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to right,  rgba(98,31,31,0.85) 0%,rgba(117,37,36,0.85) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#d9621f1f', endColorstr='#d9752524',GradientType=1 ); /* IE6-9 */
+}
+
+.main-menu 
+{
+    position: fixed;
+    background: transparent;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    line-height: 100px;
+    padding: 10px 0;
+    z-index: 3;
+    transition: all .3s ease-in-out;
+}
+
+.main-menu a.active 
+{
+    color:#ff7f6a;
+}
+
+.main-menu.main-menu-bkg 
+{
+     background: #ff7f6a;
+    line-height: 50px;
+}
+
+.main-menu.main-menu-bkg a.active  
+{
+    color:#333;
+}
+
+.main-menu.main-menu-bkg .logo img 
+{
+    height: 40px;
+}
+
+.navigation a 
+{
+    color:#fff;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.navigation a:last-of-type {
+    margin-right: 0;
+}
+
+.welcome-text 
+{
+    text-align: center;
+    color:white;
+    line-height: 1.4;
+    margin-top: 200px;
+    position: relative;
+    z-index: 2;
+}
+
+.main-image.sub-page .welcome-text 
+{
+    margin-top: 140px;
+}
+
+.main-image.sub-page .welcome-text h1
+{
+    font-size: 50px;
+}
+
+.welcome-text h3 {
+    margin-top: 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    display: inline-block;
+    line-height: 1;
+    color:#ff7f6a;
+    font-weight: bold;
+}
+
+.welcome-text h3:before,
+.welcome-text h3:after
+{
+    content:'';
+    height: 5px;
+    margin-top: 3px;
+    padding-top: 1px;
+    width: 50px;
+    display: inline-block;
+    border-top: 1px solid #ff7f6a;
+    border-bottom: 1px solid #ff7f6a;
+}
+
+.welcome-text h3:before 
+{
+    margin-right: 5px;
+    float: left;
+}
+
+.welcome-text h3:after 
+{
+    margin-left: 5px;
+    float: right;
+}
+
+.big-margin 
+{
+    margin: 100px auto;
+}
+
+.icon 
+{
+    margin: 40px auto;
+    display: inline-block;
+}
+
+.read-more-button 
+{
+    display: inline-block;
+    line-height: 40px;
+    height: 40px;
+    padding: 0 15px;
+    color:#83221d;
+    font-weight: bold;
+    border:1px solid #83221d;
+    border-radius: 3px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.read-more-button:hover 
+{
+    text-decoration: none;
+    color:#541613;
+    border-color: #541613;
+}
+
+.map 
+{
+    overflow:hidden;
+    position: relative;
+}
+
+.map:after 
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    content:'';
+}
+
+.contact-box 
+{
+    position: absolute;
+    top: 30px;
+    height: 540px;
+    left: calc((100% - 1170px) / 2);
+    z-index: 2;
+    width: 360px;
+    background: white;
+    border-radius: 3px;
+    padding: 30px 60px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,.1);
+}
+
+.contact-box h2:after 
+{
+    content:'';
+    display: block;
+    width:75px;
+    height: 1px;
+    background: #ddd;
+    margin: 30px auto;
+}
+
+.info-box 
+{
+    margin-bottom: 15px;
+}
+
+.info-box small,
+.info-box strong 
+{
+    display: block;
+}
+
+.info-box small 
+{
+     font-size: 14px;   
+}
+
+.info-box strong 
+{
+    color: #83221d;
+    font-size: 16px;
+}
+
+footer 
+{
+    margin: 20px auto 30px auto;
+}
+
+.footer-menu 
+{
+    font-size: 12px;
+}
+
+.footer-menu a 
+{
+    color:#999;
+    margin-right: 10px;
+    font-size: 11px;
+}
+
+.footer-menu a.active 
+{
+    font-weight: bold;
+    color:#666;
+}
+
+h4 
+{
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color:#666;
+}
+
+.user-image {
+    border-radius: 50%;
+    max-width: 100%;
+}
+
+.nav-tabs.user-tabs 
+{
+    border-bottom: none;
+    text-align: right;
+}
+
+.nav-tabs.user-tabs li
+{
+    float: right;  
+}
+
+.nav-tabs.user-tabs li a, 
+.nav-tabs.user-tabs li a:active,
+.nav-tabs.user-tabs li a:focus,
+.nav-tabs.user-tabs li a:hover
+{
+    border:none;
+    margin: 0 !important;
+    border-radius: 0!important;
+    background: transparent;
+}
+
+.nav-tabs.user-tabs li a.active {
+    border: none:!important;
+}
+
+.nav-tabs.user-tabs li a.active:hover,
+.nav-tabs.user-tabs li a.active:active,
+.nav-tabs.user-tabs li a.active:focus
+{
+    background: transparent;
+    border: none:!important;
+}
+.nav-tabs.user-tabs li a:hover 
+{
+    border:none;
+}
+
+.nav-tabs.user-tabs li {
+    border:1px solid #ff7f6a;
+    margin: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.nav-tabs.user-tabs li:first-of-type 
+{
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.nav-tabs.user-tabs li:last-of-type 
+{
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    margin-right: -1px;
+}
+
+.nav-tabs.user-tabs li.active 
+{
+    background: #ff7f6a;
+}
+
+.nav-tabs.user-tabs li a 
+{
+    color:#ff7f6a;
+    font-weight: bold;
+}
+.nav-tabs.user-tabs li.active a 
+{
+    color:#fff;
+}
+
+
+
+
+
+
+
+

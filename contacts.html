@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href='https://fonts.googleapis.com/css?family=Six+Caps' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic&subset=latin,cyrillic-ext,latin-ext,cyrillic' rel='stylesheet' type='text/css'>
+    <title>Todorov & Panteleeva Law Firm</title>
+    <meta name="description" content="Регистрирахме Адвокатско дружество 'Тодоров и Пантелеева' през 2009г., а преди това, в периода 2002 -2009г., работихме в гражданско съдружие и на самостоятелна практика.">
+    <meta name="keywords" content="Тодоров, Пантелеева, Адвокатска, Кантора, София, България">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+</head>
+<body>
+    <div class="main-menu">
+        <div class="container">
+            <a class="logo" href="index.html" class="pull-left col-lg-2">
+                <img src="assets/img/logo.png" alt="Todorov & Panteleeva">
+            </a>
+            <div class="navigation col-lg-10 pull-right text-right">
+                <a href="index.html">НАЧАЛО</a>
+                <a href="company.html">ЗА ФИРМАТА</a>
+                <a href="professionals.html">ПРОФЕСИОНАЛИСТИ</a>
+                <a href="services.html">УСЛУГИ</a>
+                <a class="active" href="contacts.html">КОНТАКТИ</a>
+            </div>
+        </div>
+    </div>
+    <div class="main-image sub-page">
+        <div class="container welcome-text">
+            <h1>Контакти</h1>
+            <h3>"Ius est ars boni et aequi" -  Правото е изкуство на доброто и справедливостта</h3>
+        </div>
+    </div>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2932.603479817074!2d23.31285691579789!3d42.690941022133345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa851482772337%3A0xd1c045f4e160bdbe!2sul.+%22Neofit+Rilski%22+4%2C+1000+Sofia%2C+Bulgaria!5e0!3m2!1sen!2sus!4v1460828967199" width="1920" height="600" frameborder="0" style="border:0" allowfullscreen></iframe>
+       <div class="container">
+            <div class="contact-box">
+                <h2>КОНТАКТИ</h2>
+                <div class="info-box">
+                    <small>Адрес</small>
+                    <strong>
+                        гр. София-1000 ул. "Неофит Рилски" №4 ет. 1 ап. 3
+                    </strong>
+                </div>
+                <div class="info-box">
+                    <small>Тел./факс</small>
+                    <strong>
+                        +359 2 851 84 39
+                    </strong>
+                </div>
+                <div class="info-box">
+                    <small>е-мейл</small>
+                    <strong>
+                        office@lawofficetp.com
+                    </strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+             <a href="" class="pull-left col-lg-2">
+                <img src="assets/img/footer-logo.png" alt="Todorov & Panteleeva">
+            </a>
+            <div class="col-lg-10 pull-right text-right footer-menu">
+                <a href="index.html">НАЧАЛО</a>
+                <a href="company.html">ЗА ФИРМАТА</a>
+                <a href="professionals.html">ПРОФЕСИОНАЛИСТИ</a>
+                <a href="services.html">УСЛУГИ</a>
+                <a class="active" href="contacts.html">КОНТАКТИ</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+    $(function() {
+        var header = $(".main-menu");
+        $(window).scroll(function() {    
+            var scroll = $(window).scrollTop();
+
+            if (scroll >= 50) {
+                header.addClass("main-menu-bkg");
+            } else {
+                header.removeClass("main-menu-bkg");
+            }
+        });
+    });
+    </script>
+</body>
+</html>
